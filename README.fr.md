@@ -42,6 +42,10 @@ Les skills sont des fichiers `.md` qui apprennent a Claude Code comment realiser
 | [literature-review](skills/academic/literature-review/) | Revue de litterature : resume, annotation, identification des lacunes |
 | [email-draft](skills/academic/email-draft/) | Brouillons d'emails universitaires avec le bon niveau de formalite |
 | [citation-verification](skills/academic/citation-verification/) | Verification de l'existence des citations : controle DOI, recherche web, validation des metadonnees |
+| [cec-table](skills/academic/cec-table/) | Claim–Evidence–Citation table before drafting; catches citation drift and fabrication early |
+| [ai-use-disclosure](skills/academic/ai-use-disclosure/) | Generate an AI-use disclosure statement from the work actually done (declare, never hide) |
+| [kakenhi-reviewer](skills/academic/kakenhi-reviewer/) | Review grant applications from the reviewer's side: 10 weaknesses of AI-written applications |
+| [paper-workspace](skills/academic/paper-workspace/) | Diff-approval paper workspace: guidelines as law, section files, Pandoc + CSL, Git |
 
 ### Redaction (3 skills)
 
@@ -92,7 +96,7 @@ cp -r /tmp/claude-code-skills/skills/development/stripe-setup .claude/skills/
 
 ### A la carte
 
-Pas besoin des 20 skills. Choisissez ceux qui correspondent a votre facon de travailler :
+Pas besoin des 24 skills. Choisissez ceux qui correspondent a votre facon de travailler :
 
 - **Developpeur indie qui lance un SaaS ?** → `ship-check`, `quick-mvp`, `stripe-setup`, `dep-audit`
 - **En train d'ecrire un article academique ?** → `literature-review`, `citation-verification`, `paper-review-reply`, `humanizer-academic`

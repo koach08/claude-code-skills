@@ -42,6 +42,10 @@ Skills sind `.md`-Dateien, die Claude Code beibringen, bestimmte Aufgaben auszuf
 | [literature-review](skills/academic/literature-review/) | Literaturrecherche: Zusammenfassung, Annotation, Forschungsluecken identifizieren |
 | [email-draft](skills/academic/email-draft/) | Entwuerfe fuer Uni-Mails mit passendem Formalitaetsgrad |
 | [citation-verification](skills/academic/citation-verification/) | Pruefen, ob Zitate wirklich existieren: DOI-Check, Websuche, Metadaten-Validierung |
+| [cec-table](skills/academic/cec-table/) | Claim–Evidence–Citation table before drafting; catches citation drift and fabrication early |
+| [ai-use-disclosure](skills/academic/ai-use-disclosure/) | Generate an AI-use disclosure statement from the work actually done (declare, never hide) |
+| [kakenhi-reviewer](skills/academic/kakenhi-reviewer/) | Review grant applications from the reviewer's side: 10 weaknesses of AI-written applications |
+| [paper-workspace](skills/academic/paper-workspace/) | Diff-approval paper workspace: guidelines as law, section files, Pandoc + CSL, Git |
 
 ### Schreiben (3 Skills)
 

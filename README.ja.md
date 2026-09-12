@@ -42,6 +42,10 @@
 | [literature-review](skills/academic/literature-review/) | 先行研究レビュー：要約、注釈、研究ギャップの分析 |
 | [email-draft](skills/academic/email-draft/) | 大学業務メールの下書き（相手に合わせて敬語を自動調整） |
 | [citation-verification](skills/academic/citation-verification/) | 引用が本当に存在するか検証（DOI照合・Web検索・メタデータチェック） |
+| [cec-table](skills/academic/cec-table/) | 本文を書く前に主張・根拠・出典の表を作る。引用ドリフトと捏造を先に潰す |
+| [ai-use-disclosure](skills/academic/ai-use-disclosure/) | 実際にやった作業からAI利用の申告文を作る（隠さず申告する） |
+| [kakenhi-reviewer](skills/academic/kakenhi-reviewer/) | 審査員・URA側から申請書を批評。AIで書いた申請書の10のマイナスポイント |
+| [paper-workspace](skills/academic/paper-workspace/) | diff承認型の論文作業場。投稿規定を法律に、節ごとのmd、Pandoc+CSL、Git必須 |
 
 ### ライティング（3個）
 
@@ -92,7 +96,7 @@ cp -r /tmp/claude-code-skills/skills/development/stripe-setup .claude/skills/
 
 ### おすすめの組み合わせ
 
-20個全部は要りません。自分のワークフローに合うものだけ選んでください。
+24個全部は要りません。自分のワークフローに合うものだけ選んでください。
 
 - **個人開発でSaaSを作ってる？** → `ship-check`, `quick-mvp`, `stripe-setup`, `dep-audit`
 - **論文を書いてる？** → `literature-review`, `citation-verification`, `paper-review-reply`, `humanizer-academic`

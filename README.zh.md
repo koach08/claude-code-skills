@@ -42,6 +42,10 @@
 | [literature-review](skills/academic/literature-review/) | 文献综述：摘要、注释、发现研究空白 |
 | [email-draft](skills/academic/email-draft/) | 起草大学事务邮件，自动匹配合适的语气 |
 | [citation-verification](skills/academic/citation-verification/) | 验证引用是否真实存在：DOI 核查、网络搜索、元数据校验 |
+| [cec-table](skills/academic/cec-table/) | Claim–Evidence–Citation table before drafting; catches citation drift and fabrication early |
+| [ai-use-disclosure](skills/academic/ai-use-disclosure/) | Generate an AI-use disclosure statement from the work actually done (declare, never hide) |
+| [kakenhi-reviewer](skills/academic/kakenhi-reviewer/) | Review grant applications from the reviewer's side: 10 weaknesses of AI-written applications |
+| [paper-workspace](skills/academic/paper-workspace/) | Diff-approval paper workspace: guidelines as law, section files, Pandoc + CSL, Git |
 
 ### 写作（3 个）
 

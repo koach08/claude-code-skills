@@ -42,6 +42,10 @@
 | [literature-review](skills/academic/literature-review/) | 선행연구 리뷰: 요약, 주석, 연구 공백 파악 |
 | [email-draft](skills/academic/email-draft/) | 대학 업무 이메일 초안 (적절한 격식 수준으로) |
 | [citation-verification](skills/academic/citation-verification/) | 인용이 실제로 존재하는지 검증: DOI 확인, 웹 검색, 메타데이터 검증 |
+| [cec-table](skills/academic/cec-table/) | Claim–Evidence–Citation table before drafting; catches citation drift and fabrication early |
+| [ai-use-disclosure](skills/academic/ai-use-disclosure/) | Generate an AI-use disclosure statement from the work actually done (declare, never hide) |
+| [kakenhi-reviewer](skills/academic/kakenhi-reviewer/) | Review grant applications from the reviewer's side: 10 weaknesses of AI-written applications |
+| [paper-workspace](skills/academic/paper-workspace/) | Diff-approval paper workspace: guidelines as law, section files, Pandoc + CSL, Git |
 
 ### 글쓰기 (3개)
 

@@ -31,7 +31,7 @@ Skills are `.md` files that teach Claude Code how to perform specific tasks. Dro
 | [product-copy](skills/development/product-copy/) | Write product descriptions for Gumroad, landing pages, app stores |
 | [gumroad-product](skills/development/gumroad-product/) | Full Gumroad listing preparation: copy, pricing, file checklist, landing page |
 
-### Academic (7 skills)
+### Academic (11 skills)
 
 | Skill | What it does |
 |-------|-------------|
@@ -42,6 +42,10 @@ Skills are `.md` files that teach Claude Code how to perform specific tasks. Dro
 | [literature-review](skills/academic/literature-review/) | Conduct literature reviews: summarize, annotate, identify gaps |
 | [email-draft](skills/academic/email-draft/) | Draft university emails with appropriate formality levels |
 | [citation-verification](skills/academic/citation-verification/) | Verify citations actually exist: DOI checks, web search, metadata validation |
+| [cec-table](skills/academic/cec-table/) | Claim–Evidence–Citation table before drafting; catches citation drift and fabrication early |
+| [ai-use-disclosure](skills/academic/ai-use-disclosure/) | Generate an AI-use disclosure statement from the work actually done (declare, never hide) |
+| [kakenhi-reviewer](skills/academic/kakenhi-reviewer/) | Review grant applications from the reviewer's side: 10 weaknesses of AI-written applications |
+| [paper-workspace](skills/academic/paper-workspace/) | Diff-approval paper workspace: guidelines as law, section files, Pandoc + CSL, Git |
 
 ### Writing (3 skills)
 
@@ -92,7 +96,7 @@ cp -r /tmp/claude-code-skills/skills/development/stripe-setup .claude/skills/
 
 ### Cherry-pick
 
-You don't need all 20 skills. Pick the ones that match your workflow:
+You don't need all 24 skills. Pick the ones that match your workflow:
 
 - **Indie developer shipping SaaS?** → `ship-check`, `quick-mvp`, `stripe-setup`, `dep-audit`
 - **Academic writing papers?** → `literature-review`, `citation-verification`, `paper-review-reply`, `humanizer-academic`
