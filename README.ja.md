@@ -1,7 +1,6 @@
 # Claude Code スキルコレクション
 
 [![License: CC BY-NC 4.0](https://img.shields.io/badge/license-CC%20BY--NC%204.0-lightgrey)](https://creativecommons.org/licenses/by-nc/4.0/)
-[![Sponsor](https://img.shields.io/badge/sponsor-Buy%20Me%20a%20Coffee-orange?logo=buy-me-a-coffee)](https://buymeacoffee.com/koach)
 
 [English](README.md) | [日本語](README.ja.md) | [Español](README.es.md) | [中文](README.zh.md) | [한국어](README.ko.md) | [Français](README.fr.md) | [Deutsch](README.de.md) | [Português](README.pt.md)
 
@@ -146,8 +145,6 @@ CC BY-NC 4.0 — 自由に使えます。自由に共有できます。クレジ
 
 ## 作者
 
-**志柿浩一郎** — 大学教員・応用言語学・個人開発者
+**Language × AI Lab**
 
 - Website: [language-smartlearning.com](https://www.language-smartlearning.com/)
-- GitHub: [@koach08](https://github.com/koach08)
-- note: [profkoichirito](https://note.com/profkoichirito)

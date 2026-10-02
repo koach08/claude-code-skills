@@ -1,7 +1,6 @@
 # Claude Code 技能合集
 
 [![License: CC BY-NC 4.0](https://img.shields.io/badge/license-CC%20BY--NC%204.0-lightgrey)](https://creativecommons.org/licenses/by-nc/4.0/)
-[![Sponsor](https://img.shields.io/badge/sponsor-Buy%20Me%20a%20Coffee-orange?logo=buy-me-a-coffee)](https://buymeacoffee.com/koach)
 
 [English](README.md) | [日本語](README.ja.md) | [Español](README.es.md) | [中文](README.zh.md) | [한국어](README.ko.md) | [Français](README.fr.md) | [Deutsch](README.de.md) | [Português](README.pt.md)
 
@@ -146,8 +145,6 @@ CC BY-NC 4.0 — 自由使用，自由分享，需要署名，禁止商业转售
 
 ## 作者
 
-**志柿浩一郎（Koichiro Shigaki）** — 大学教师、应用语言学研究者、独立开发者。
+**Language × AI Lab**
 
 - 网站：[language-smartlearning.com](https://www.language-smartlearning.com/)
-- GitHub：[@koach08](https://github.com/koach08)
-- note：[profkoichirito](https://note.com/profkoichirito)

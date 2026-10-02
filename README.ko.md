@@ -1,7 +1,6 @@
 # Claude Code 스킬 모음
 
 [![License: CC BY-NC 4.0](https://img.shields.io/badge/license-CC%20BY--NC%204.0-lightgrey)](https://creativecommons.org/licenses/by-nc/4.0/)
-[![Sponsor](https://img.shields.io/badge/sponsor-Buy%20Me%20a%20Coffee-orange?logo=buy-me-a-coffee)](https://buymeacoffee.com/koach)
 
 [English](README.md) | [日本語](README.ja.md) | [Español](README.es.md) | [中文](README.zh.md) | [한국어](README.ko.md) | [Français](README.fr.md) | [Deutsch](README.de.md) | [Português](README.pt.md)
 
@@ -146,8 +145,6 @@ CC BY-NC 4.0 — 자유롭게 사용, 자유롭게 공유, 저작자 표시 필�
 
 ## 저자
 
-**시가키 코이치로 (Koichiro Shigaki)** — 대학 교원, 응용언어학 연구자, 인디 개발자.
+**Language × AI Lab**
 
 - Website: [language-smartlearning.com](https://www.language-smartlearning.com/)
-- GitHub: [@koach08](https://github.com/koach08)
-- note: [profkoichirito](https://note.com/profkoichirito)
